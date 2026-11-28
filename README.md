@@ -1,10 +1,10 @@
 # Fluent JDBC Client for Jakarta EE/CDI
 
-> **📣 This project is moving to the new [FluDa](https://github.com/fludakit) community.**
+> **📣 This repository is archived. Development continues at [fludakit/jdbc-client](https://github.com/fludakit/jdbc-client).**
 > FluDa (**Flu**ent **Da**ta Toolkit for Jakarta EE/CDI) is the new home for this
 > code and the wider data-access toolkit built around it. Please follow
-> development, file issues, and contribute at
-> [github.com/fludakit](https://github.com/fludakit).
+> development, file issues, and contribute there; the reference documentation
+> is published at [fludakit.github.io/jdbc-client](https://fludakit.github.io/jdbc-client/).
 
 A lightweight, framework-agnostic fluent JDBC client for Jakarta EE and CDI
 applications. It mirrors the developer experience of Spring's `JdbcClient`
